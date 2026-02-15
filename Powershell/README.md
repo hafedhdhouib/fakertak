@@ -8,7 +8,7 @@ This folder contains commands and tips for PowerShell, documented in both French
 
 ## Exemple / Example
 
-### Commande : `Get-PSReadLineOption.HistorySavePath`
+### Commande : `(Get-PSReadLineOption).HistorySavePath`
 
 - **Français** :
   - Description : Chemin où l'historique des commandes est sauvegardé.
@@ -22,4 +22,36 @@ This folder contains commands and tips for PowerShell, documented in both French
   - Example:
     ```powershell
     (Get-PSReadLineOption).HistorySavePath
+    ```
+
+### Commande : `Test-Connection -ComputerName google.com`
+
+- **Français** :
+  - Description : Vérifie la connectivité réseau avec un ordinateur distant.
+  - Exemple :
+    ```powershell
+    Test-Connection -ComputerName google.com
+    ```
+
+- **English** :
+  - Description: Tests network connectivity to a remote computer.
+  - Example:
+    ```powershell
+    Test-Connection -ComputerName google.com
+    ```
+
+### Commande : `Get-Process | Sort-Object -Property CPU -Descending`
+
+- **Français** :
+  - Description : Liste les processus en cours, triés par utilisation CPU.
+  - Exemple :
+    ```powershell
+    Get-Process | Sort-Object -Property CPU -Descending
+    ```
+
+- **English** :
+  - Description: Lists running processes sorted by CPU usage.
+  - Example:
+    ```powershell
+    Get-Process | Sort-Object -Property CPU -Descending
     ```
